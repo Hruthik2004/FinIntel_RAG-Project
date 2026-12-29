@@ -1,0 +1,51 @@
+{
+  "dataset": "5 hand-authored synthetic questions",
+  "hit_at_3": 1.0,
+  "mrr_at_3": 1.0,
+  "cases": [
+    {
+      "question": "receipt and reimbursement policy",
+      "expected": "Expense_Policy.txt",
+      "rank": 1,
+      "retrieved": [
+        "Expense_Policy.txt"
+      ]
+    },
+    {
+      "question": "quarterly revenue and operating expenses",
+      "expected": "Q3_Finance_Report.txt",
+      "rank": 1,
+      "retrieved": [
+        "Q3_Finance_Report.txt"
+      ]
+    },
+    {
+      "question": "Meridian data warehouse maintenance invoice",
+      "expected": "Meridian_Invoice_2026-044.txt",
+      "rank": 1,
+      "retrieved": [
+        "Meridian_Invoice_2026-044.txt",
+        "Audit_Procedure.txt",
+        "Northstar_Invoice_2026-018.txt"
+      ]
+    },
+    {
+      "question": "Northstar cloud infrastructure net 30",
+      "expected": "Northstar_Invoice_2026-018.txt",
+      "rank": 1,
+      "retrieved": [
+        "Northstar_Invoice_2026-018.txt"
+      ]
+    },
+    {
+      "question": "match purchase order invoice audit procedure",
+      "expected": "Audit_Procedure.txt",
+      "rank": 1,
+      "retrieved": [
+        "Audit_Procedure.txt",
+        "Meridian_Invoice_2026-044.txt",
+        "Northstar_Invoice_2026-018.txt"
+      ]
+    }
+  ]
+}
